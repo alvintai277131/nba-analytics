@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-barlow: 'Barlow', system-ui, sans-serif;
+}
+
+body {
+  font-family: var(--font-barlow), system-ui, sans-serif;
+  background-color: #0a0e1a;
+}
+
+@layer components {
+  .card {
+    @apply bg-court-card border border-court-border rounded-xl p-6;
+  }
+  .stat-card {
+    @apply bg-court-card border border-court-border rounded-lg p-4 text-center;
+  }
+  .badge {
+    @apply inline-block px-2 py-0.5 rounded text-xs font-semibold bg-court-border text-gray-300;
+  }
+  .btn-primary {
+    @apply px-4 py-2 bg-court-accent text-black font-semibold rounded-lg hover:opacity-90 transition-opacity text-sm;
+  }
+}
