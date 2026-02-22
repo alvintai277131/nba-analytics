@@ -1,4 +1,4 @@
-# 🏀 NBA Analytics — Basketball Savant
+#  NBA Analytics — Basketball Savant
 
 A full-stack NBA analytics platform with leaderboards, player profiles, shot charts, and advanced metrics. Built with FastAPI, PostgreSQL, and Next.js.
 
